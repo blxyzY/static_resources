@@ -1,8 +1,0 @@
-• Added RKP keyboxes support
-• Fixed Samsung Camera OCR on legacy devices
-• Minor adjustments & fixes
-• (A52s/M52) Added "Pause USB charging when gaming" feature
-• (A52s/A73/M52) Updated kernel to 5.4.302
-• (A71/M52) Improved speaker audio quality
-• (S20 FE) Fix Samsung Camera Night mode issues
-• (S20 FE) Fix Samsung Camera Shot suggestions issues
