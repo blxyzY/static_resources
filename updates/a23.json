@@ -1,0 +1,22 @@
+{
+  "response": [
+    {
+      "datetime": 1796741100,
+      "filename": "ProjectZesT_7.2.0_20261208_a23-sign.zip",
+      "id": "a4a65dbabeae92e7d420578fb80e5af422cf49deb3074f24139a458d3df5ba4a",
+      "sha256": "a4a65dbabeae92e7d420578fb80e5af422cf49deb3074f24139a458d3df5ba4a",
+      "romtype": "UNOFFICIAL",
+      "size": 5474899201,
+      "url": "https://github.com/blxyzY/ProjectZesT/releases/download/7.2.5/ProjectZesT_7.2.0_20261208_a23-sign.zip.000|https://github.com/blxyzY/ProjectZesT/releases/download/7.2.5/ProjectZesT_7.2.0_20261208_a23-sign.zip.001|https://github.com/blxyzY/ProjectZesT/releases/download/7.2.5/ProjectZesT_7.2.0_20261208_a23-sign.zip.002",
+      "version": "V7.2.5",
+      "oneui_title": "One UI 9",
+      "oneui_version": "9",
+      "android_version": "17",
+      "security_patch": "2026-09-05",
+      "changelog": [
+        "Latest ProjectZesT system improvements",
+        "Performance and stability optimizations"
+      ]
+    }
+  ]
+}
