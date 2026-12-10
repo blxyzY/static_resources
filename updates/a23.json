@@ -24,8 +24,6 @@
         "back to using aod service",
         "fix bluetooth that has no sound when the cellphone is connected",
         "added OTA updater (thanks to https://t.me/LineageOS_Global for based)",
-        "fixed GalaxyAI which had some bugs and added some other AI",
-        "fixed language offline missing and fixed translator dont work",
         "added zest and zile apk in rom, this is not a system apk so you are free to delete it (big thanks to @A_BODA_0 and the website team\u2764\ufe0f)"
       ]
     }
