@@ -1,30 +1,23 @@
 {
   "response": [
     {
-      "datetime": 1796925211,
-      "filename": "ProjectZesT_7.2.5_20261210_a23-sign.zip",
-      "id": "435c320662971453e855c036a2c1d5fd69dea22d07620fdef0f833f7f4e495f7",
-      "sha256": "435c320662971453e855c036a2c1d5fd69dea22d07620fdef0f833f7f4e495f7",
+      "datetime": 1796988717,
+      "filename": "ProjectZesT_7.2.6_20261211_a23-sign.zip",
+      "id": "002c657e36cfcfbae1462b47ec2a007f958e827ea65d1f4b60c1b4e8ec727203",
+      "sha256": "002c657e36cfcfbae1462b47ec2a007f958e827ea65d1f4b60c1b4e8ec727203",
       "romtype": "OFFICIAL",
-      "size": 5378454463,
-      "url": "https://github.com/blxyzY/ProjectZesT/releases/download/7.2.5/ProjectZesT_7.2.5_20261210_a23-sign.zip.000|https://github.com/blxyzY/ProjectZesT/releases/download/7.2.5/ProjectZesT_7.2.5_20261210_a23-sign.zip.001|https://github.com/blxyzY/ProjectZesT/releases/download/7.2.5/ProjectZesT_7.2.5_20261210_a23-sign.zip.002",
-      "version": "V7.2.5",
+      "size": 5445695757,
+      "url": "https://github.com/blxyzY/ProjectZesT/releases/download/7.2.6/ProjectZesT_7.2.6_20261211_a23-sign.zip.000|https://github.com/blxyzY/ProjectZesT/releases/download/7.2.6/ProjectZesT_7.2.6_20261211_a23-sign.zip.001|https://github.com/blxyzY/ProjectZesT/releases/download/7.2.6/ProjectZesT_7.2.6_20261211_a23-sign.zip.002",
+      "version": "V7.2.6",
       "oneui_title": "One UI 9",
       "oneui_version": "9",
       "android_version": "17",
       "security_patch": "2026-09-05",
       "changelog": [
-        "separate zest exclusive menu with zest settings, and improve the appearance and add themes",
-        "fixed the slider menu that wasn't working previously in zest exclusive",
-        "updated the IOS controlcenter and added a new notification menu (thanks to https://t.me/cupertinofication for based apk)",
-        "update dynamic island and fix and add some features like liquid (thanks for https://t.me/hunlinse for based apk)",
-        "added IOS volumebar (thanks to https://t.me/s23_hype for based apk)",
-        "fixed fonts requiring a reboot after changing fonts, now changing fonts doesn't require a reboot anymore",
-        "added dressroom-advanced (maybe the depth wallpaper feature doesn't work)",
-        "back to using aod service",
-        "fix bluetooth that has no sound when the cellphone is connected",
-        "added OTA updater (thanks to https://t.me/LineageOS_Global for based)",
-        "added zest and zile apk in rom, this is not a system apk so you are free to delete it (big thanks to @A_BODA_0 and the website team\u2764\ufe0f)"
+        "removed some mods and patches",
+        "removed previous a2dp offload patch and replaced with new one",
+        "added some missing Samsung apps",
+        "added offlinelaguagemodel previously missing"
       ]
     }
   ]
