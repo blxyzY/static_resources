@@ -9,7 +9,6 @@
       "security_patch": "2026-11-05",
       "changelog": [
         "fixed dynamic island downloads",
-        "calls, and flashlight",
         "added media like button",
         "enabled triple island by default",
         "added close-to-island animation",
@@ -35,7 +34,6 @@
       "security_patch": "2026-11-05",
       "changelog": [
         "fixed dynamic island downloads",
-        "calls, and flashlight",
         "added media like button",
         "enabled triple island by default",
         "added close-to-island animation",
