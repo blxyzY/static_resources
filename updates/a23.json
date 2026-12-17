@@ -1,0 +1,37 @@
+{
+  "response": [
+    {
+      "datetime": 1797531874,
+      "version": "7.4.5",
+      "oneui_title": "One UI 9",
+      "oneui_version": "9",
+      "android_version": "17",
+      "security_patch": "2026-11-05",
+      "changelog": [],
+      "filename": "ProjectZesT_7.4.5_20261217_a23-sign.zip",
+      "id": "e4711ea054f562ac2af050de2129faccea128a59844416628a04ef1e8ef230e9",
+      "sha256": "e4711ea054f562ac2af050de2129faccea128a59844416628a04ef1e8ef230e9",
+      "romtype": "OFFICIAL",
+      "size": 5547383982,
+      "url": "https://github.com/blxyzY/ProjectZesT/releases/download/ProjectZesT-a23-20261217-31e2b59/ProjectZesT_7.4.5_20261217_a23-sign.zip.000|https://github.com/blxyzY/ProjectZesT/releases/download/ProjectZesT-a23-20261217-31e2b59/ProjectZesT_7.4.5_20261217_a23-sign.zip.001|https://github.com/blxyzY/ProjectZesT/releases/download/ProjectZesT-a23-20261217-31e2b59/ProjectZesT_7.4.5_20261217_a23-sign.zip.002",
+      "is_incremental": false
+    },
+    {
+      "datetime": 1797531874,
+      "version": "7.4.5",
+      "oneui_title": "One UI 9",
+      "oneui_version": "9",
+      "android_version": "17",
+      "security_patch": "2026-11-05",
+      "changelog": [],
+      "filename": "ProjectZesT_7.4.5_20261217_a23-INCREMENTAL_1797341886-sign.zip",
+      "id": "c651da225859745efa5a6ef28ded02eb16acffd8934baffb46a88a0dab4100e3",
+      "sha256": "c651da225859745efa5a6ef28ded02eb16acffd8934baffb46a88a0dab4100e3",
+      "romtype": "INCREMENTAL",
+      "size": 287498978,
+      "url": "https://github.com/blxyzY/ProjectZesT/releases/download/ProjectZesT-a23-20261217-31e2b59/ProjectZesT_7.4.5_20261217_a23-INCREMENTAL_1797341886-sign.zip",
+      "is_incremental": true,
+      "incremental_from": "7.4.1"
+    }
+  ]
+}
