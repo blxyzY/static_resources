@@ -14,8 +14,6 @@
         "enabled triple island by default",
         "added close-to-island animation",
         "improved notification center and control center",
-        "added blur modes and clock toggles",
-        "fixed lockscreen clock resetting",
         "Fixed bootanimation zip",
         "fixed ota updater and sdhms crash",
         "improved ram management"
@@ -42,8 +40,6 @@
         "enabled triple island by default",
         "added close-to-island animation",
         "improved notification center and control center",
-        "added blur modes and clock toggles",
-        "fixed lockscreen clock resetting",
         "Fixed bootanimation zip",
         "fixed ota updater and sdhms crash",
         "improved ram management"
